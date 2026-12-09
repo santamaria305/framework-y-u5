@@ -1,0 +1,42 @@
+body {
+    margin: 0;
+}
+
+.tablero {
+    position: relative;
+    width: 320px;
+    height: 320px;
+    border: 2px solid #333;
+}
+
+.casilla {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+}
+
+.clara {
+    background-color: #eeeed2;
+}
+
+.oscura {
+    background-color: #5f7659;
+}
+
+.fila-1 { top: 0px; }
+.fila-2 { top: 40px; }
+.fila-3 { top: 80px; }
+.fila-4 { top: 120px; }
+.fila-5 { top: 160px; }
+.fila-6 { top: 200px; }
+.fila-7 { top: 240px; }
+.fila-8 { top: 280px; }
+
+.columna-1 { left: 0px; }
+.columna-2 { left: 40px; }
+.columna-3 { left: 80px; }
+.columna-4 { left: 120px; }
+.columna-5 { left: 160px; }
+.columna-6 { left: 200px; }
+.columna-7 { left: 240px; }
+.columna-8 { left: 280px; }
